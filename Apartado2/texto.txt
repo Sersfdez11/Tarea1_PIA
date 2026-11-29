@@ -1,0 +1,3 @@
+Hola, me gusta Python.
+Python es un lenguaje de programación.
+Hola, Python y datos.
